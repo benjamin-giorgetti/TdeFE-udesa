@@ -1,0 +1,23 @@
+body {
+    background-color: lightcyan;
+}  
+
+h1 {
+    color: lightblue;
+    font-family: Arial, sans-serif;
+    background-color: mediumaquamarine;
+    font-size: x-large;
+}
+
+h2 {
+    color: red;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: royalblue;
+    font-size: large;
+}
+
+#subtitulo2 {
+    color: white;
+    background-color: black;
+}
+
