@@ -1,23 +1,27 @@
 body {
-    background-color: lightcyan;
-}  
+    background-color: lightblue;
+}
 
 h1 {
-    color: lightblue;
-    font-family: Arial, sans-serif;
-    background-color: mediumaquamarine;
-    font-size: x-large;
+    color: black;
+    text-align: center;
+    font-size: 100px;
+
 }
 
 h2 {
-    color: red;
-    font-family: 'Courier New', Courier, monospace;
-    background-color: royalblue;
-    font-size: large;
-}
-
-#subtitulo2 {
     color: white;
+    text-align: center;
     background-color: black;
 }
 
+li {
+    font-weight: bold;
+}
+
+ol {
+    background-color: red;
+    text-align: center;
+    color: white;
+    text-decoration: underline;
+}
