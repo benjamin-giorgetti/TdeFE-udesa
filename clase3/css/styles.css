@@ -1,11 +1,14 @@
 body {
-    background-color: lightblue;
+    background-image: url('../img/fondo.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
 }
 
 h1 {
     color: black;
     text-align: center;
-    font-size: 100px;
+    font-size: 52px;
 
 }
 
@@ -13,6 +16,10 @@ h2 {
     color: white;
     text-align: center;
     background-color: black;
+}
+
+ul {
+    margin: 10px;
 }
 
 li {
